@@ -1,0 +1,932 @@
+@font-face {
+  font-family: 'drsainaicon';
+  src: url('../assets/fonts/eot/drsainaicon.eot?ylqclr');
+  src:
+    url('../assets/fonts/eot/drsainaicon.eot?ylqclr#iefix') format('embedded-opentype'),
+    url('../assets/fonts/ttf/drsainaicon.ttf?ylqclr') format('truetype'),
+    url('../assets/fonts/woff/drsainaicon.woff?ylqclr') format('woff'),
+    url('../assets/fonts/svg/drsainaicon.svg?ylqclr#drsainaicon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^='icon-'],
+[class*=' icon-'] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'drsainaicon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-camera_24_filled:before {
+  content: '\e947';
+}
+.icon-camera_24_regular:before {
+  content: '\e948';
+}
+.icon-clock_toolbox_24_filled:before {
+  content: '\e934';
+}
+.icon-clock_toolbox_24_regular:before {
+  content: '\e935';
+}
+.icon-comment_dismiss_24_filled:before {
+  content: '\e936';
+}
+.icon-comment_dismiss_24_regular:before {
+  content: '\e937';
+}
+.icon-comment_checkmark_24_filled:before {
+  content: '\e93a';
+}
+.icon-comment_checkmark_24_regular:before {
+  content: '\e93b';
+}
+.icon-history_24_filled:before {
+  content: '\e93c';
+}
+.icon-history_24_regular:before {
+  content: '\e93d';
+}
+.icon-mail_inbox_arrow_down_20_filled:before {
+  content: '\e93e';
+}
+.icon-mail_inbox_arrow_down_20_regular:before {
+  content: '\e93f';
+}
+.icon-comment_note_24_filled:before {
+  content: '\e940';
+}
+.icon-comment_note_24_regular:before {
+  content: '\ec24';
+}
+.icon-document_data_20_filled:before {
+  content: '\e941';
+}
+.icon-document_data_20_regular:before {
+  content: '\e942';
+}
+.icon-person_pill_24_filled:before {
+  content: '\e943';
+}
+.icon-person_pill_24_regular:before {
+  content: '\e944';
+}
+.icon-document_pill_24_filled:before {
+  content: '\e945';
+}
+.icon-document_pill_24_regular:before {
+  content: '\e946';
+}
+.icon-delete_24_filled:before {
+  content: '\e927';
+}
+.icon-delete_24_regular1:before {
+  content: '\e92c';
+}
+.icon-mic_24_filled:before {
+  content: '\e92d';
+}
+.icon-mic_24_regular:before {
+  content: '\e92e';
+}
+.icon-pause_24_filled:before {
+  content: '\e92f';
+}
+.icon-pause_24_regular:before {
+  content: '\e930';
+}
+.icon-play_24_filled:before {
+  content: '\e931';
+}
+.icon-play_24_regular:before {
+  content: '\e933';
+}
+.icon-Brain_24_Regular:before {
+  content: '\e910';
+}
+.icon-ai_assistant_24_regular:before {
+  content: '\e900';
+}
+.icon-Hospital_24_Regular:before {
+  content: '\e901';
+}
+.icon-Calendar_Basic_24_Regular:before {
+  content: '\e902';
+}
+.icon-Calendar_Time_24_Regular:before {
+  content: '\e903';
+}
+.icon-Download_24_Regular:before {
+  content: '\e904';
+}
+.icon-Shield_24_Regular:before {
+  content: '\e905';
+}
+.icon-Copy_24_Regular:before {
+  content: '\e906';
+}
+.icon-Comment_Add_24_Regular:before {
+  content: '\e907';
+}
+.icon-Comment_Forward_24_Regular:before {
+  content: '\e908';
+}
+.icon-Document_Simple_24_Regular:before {
+  content: '\e909';
+}
+.icon-Dollar_24_Regular:before {
+  content: '\e90a';
+}
+.icon-Regular:before {
+  content: '\e90b';
+}
+.icon-Regular1:before {
+  content: '\e90c';
+}
+.icon-Exit_24_Regular:before {
+  content: '\e90d';
+}
+.icon-Filter_24_Filled:before {
+  content: '\e90e';
+}
+.icon-Hashtag_24_Regular:before {
+  content: '\e90f';
+}
+.icon-Interpretation_24_Filled:before {
+  content: '\e911';
+}
+.icon-notepad_20_filled:before {
+  content: '\e912';
+}
+.icon-Interpretation_Visit_24_Regular:before {
+  content: '\e913';
+}
+.icon-Med_24_Filled:before {
+  content: '\e914';
+}
+.icon-Sample_24_Regular:before {
+  content: '\e915';
+}
+.icon-Sample_Deliverry_24_Regular:before {
+  content: '\e916';
+}
+.icon-Umbrella_24_Regular:before {
+  content: '\e917';
+}
+.icon-User_24_Regular:before {
+  content: '\e918';
+}
+.icon-Warning_24_Filled:before {
+  content: '\e919';
+}
+.icon-arrow_up_24_filled:before {
+  content: '\e91a';
+}
+.icon-umbrella_20_regular:before {
+  content: '\e91b';
+}
+.icon-arrow_up_24_regular:before {
+  content: '\e91c';
+}
+.icon-savings_16_filled:before {
+  content: '\e91d';
+}
+.icon-chevron_left_20_filled:before {
+  content: '\e91e';
+}
+.icon-chevron_left_20_regular:before {
+  content: '\e91f';
+}
+.icon-emoji_24_regular:before {
+  content: '\e920';
+}
+.icon-chevron_rown_20_regular:before {
+  content: '\e921';
+}
+.icon-person_20_filled:before {
+  content: '\e922';
+}
+.icon-emoji_angry_24_regular:before {
+  content: '\e923';
+}
+.icon-emoji_laugh_24_regular:before {
+  content: '\e924';
+}
+.icon-emoji_meh_24_regular:before {
+  content: '\e925';
+}
+.icon-emoji_sad_24_regular:before {
+  content: '\e926';
+}
+.icon-call_connecting_20_filled:before {
+  content: '\e928';
+}
+.icon-call_connecting_20_regular:before {
+  content: '\e929';
+}
+.icon-call_connecting_20_regular1:before {
+  content: '\e92a';
+}
+.icon-arrow_enter_20_regular:before {
+  content: '\e92b';
+}
+.icon-Add_24_Filled:before {
+  content: '\e932';
+}
+.icon-Alert_Badge_20_Filled:before {
+  content: '\e938';
+}
+.icon-Alert_Badge_20_Filled1:before {
+  content: '\e939';
+}
+.icon-anesthesiologist_20_Regular:before {
+  content: '\e976';
+}
+.icon-Filled:before {
+  content: '\e977';
+}
+.icon-Regular2:before {
+  content: '\e978';
+}
+.icon-add_24_filled:before {
+  content: '\e979';
+}
+.icon-add_24_regular1:before {
+  content: '\e97a';
+}
+.icon-add_24_regular:before {
+  content: '\e97b';
+}
+.icon-anesthesiologist_20_Regular1:before {
+  content: '\e97c';
+}
+.icon-alert_24_filled:before {
+  content: '\e97f';
+}
+.icon-arrow_counterclockwise_dashes_24_filled:before {
+  content: '\e9c5';
+}
+.icon-arrow_down_24_regular:before {
+  content: '\e9ca';
+}
+.icon-arrow_download_24_regular:before {
+  content: '\e9ce';
+}
+.icon-arrow_left_24_filled:before {
+  content: '\e9e7';
+}
+.icon-arrow_left_24_regular:before {
+  content: '\e9e8';
+}
+.icon-arrow_reset_24_filled:before {
+  content: '\ea03';
+}
+.icon-arrow_right_24_filled:before {
+  content: '\ea05';
+}
+.icon-arrow_right_24_regular:before {
+  content: '\ea06';
+}
+.icon-arrow_sync_24_filled:before {
+  content: '\ea19';
+}
+.icon-arrow_sync_24_regular:before {
+  content: '\ea1a';
+}
+.icon-arrow_trending_checkmark_24_filled:before {
+  content: '\ea1f';
+}
+.icon-attach_24_regular:before {
+  content: '\ea36';
+}
+.icon-book_contacts_24_filled:before {
+  content: '\ea5d';
+}
+.icon-book_information_24_filled:before {
+  content: '\ea63';
+}
+.icon-call_connecting_24_filled:before {
+  content: '\ea6f';
+}
+.icon-Call_Connecting_24_Regular:before {
+  content: '\ea70';
+}
+.icon-Call_Connecting_24_Regular1:before {
+  content: '\ea71';
+}
+.icon-Psychotherapy_24_regular:before {
+  content: '\ea83';
+}
+.icon-Filled1:before {
+  content: '\ea84';
+}
+.icon-Psychotherapy_24_regular1:before {
+  content: '\ea85';
+}
+.icon-call_connecting_32_filled:before {
+  content: '\eaa4';
+}
+.icon-call_connecting_32_regular:before {
+  content: '\eaa5';
+}
+.icon-building_24_regular:before {
+  content: '\eaa7';
+}
+.icon-building_retail_24_filled:before {
+  content: '\eab4';
+}
+.icon-building_retail_toolbox_24_filled:before {
+  content: '\eaba';
+}
+.icon-calendar_checkmark_24_regular:before {
+  content: '\ead1';
+}
+.icon-calendar_clock_24_filled:before {
+  content: '\ead2';
+}
+.icon-calendar_clock_24_filled1:before {
+  content: '\ead3';
+}
+.icon-calendar_clock_24_regular:before {
+  content: '\ead4';
+}
+.icon-calendar_day_24_regular:before {
+  content: '\ead5';
+}
+.icon-calendar_edit_24_regular:before {
+  content: '\ead7';
+}
+.icon-calendar_rtl_24_regular:before {
+  content: '\eaeb';
+}
+.icon-chevron_down_28_filled:before {
+  content: '\eaf4';
+}
+.icon-chevron_down_28_regular:before {
+  content: '\eaf5';
+}
+.icon-call_24_filled:before {
+  content: '\eaf8';
+}
+.icon-call_24_regular:before {
+  content: '\eaf9';
+}
+.icon-call_24_regular1:before {
+  content: '\eafa';
+}
+.icon-caret_down_24_filled:before {
+  content: '\eb1e';
+}
+.icon-Filled2:before {
+  content: '\eb2c';
+}
+.icon-Filled3:before {
+  content: '\eb2d';
+}
+.icon-comment_16_filled:before {
+  content: '\eb42';
+}
+.icon-umbrella_16_filled:before {
+  content: '\eb44';
+}
+.icon-chevron_up_16_regular:before {
+  content: '\eb47';
+}
+.icon-certificate_24_regular:before {
+  content: '\eb49';
+}
+.icon-chat_24_filled:before {
+  content: '\eb5a';
+}
+.icon-chat_24_regular:before {
+  content: '\eb5b';
+}
+.icon-chat_help_24_regular:before {
+  content: '\eb5f';
+}
+.icon-chat_warning_24_filled:before {
+  content: '\eb68';
+}
+.icon-chat_warning_24_regular:before {
+  content: '\eb69';
+}
+.icon-checkmark_24_filled:before {
+  content: '\eb7c';
+}
+.icon-checkmark_24_regular:before {
+  content: '\eb7d';
+}
+.icon-checkmark_circle_24_filled:before {
+  content: '\eb7e';
+}
+.icon-checkmark_circle_24_regular:before {
+  content: '\eb7f';
+}
+.icon-checkmark_lock_24_filled:before {
+  content: '\eb80';
+}
+.icon-chevron_down_24_filled:before {
+  content: '\eb88';
+}
+.icon-chevron_down_24_regular:before {
+  content: '\eb89';
+}
+.icon-chevron_left_24_filled:before {
+  content: '\eb8a';
+}
+.icon-chevron_left_24_regular:before {
+  content: '\eb8b';
+}
+.icon-chevron_right_24_filled:before {
+  content: '\eb8c';
+}
+.icon-chevron_right_24_regular:before {
+  content: '\eb8d';
+}
+.icon-chevron_up_24_filled:before {
+  content: '\eb8e';
+}
+.icon-chevron_up_24_regular:before {
+  content: '\eb8f';
+}
+.icon-circle_24_filled:before {
+  content: '\eb92';
+}
+.icon-chevron_left_16_filled:before {
+  content: '\eba2';
+}
+.icon-chevron_left_16_regular:before {
+  content: '\eba3';
+}
+.icon-clipboard_24_filled:before {
+  content: '\eba4';
+}
+.icon-clipboard_24_filled1:before {
+  content: '\eba5';
+}
+.icon-clipboard_more_24_filled:before {
+  content: '\ebb6';
+}
+.icon-clipboard_task_list_rtl_24_filled:before {
+  content: '\ebc6';
+}
+.icon-clipboard_task_list_rtl_24_regular:before {
+  content: '\ebc7';
+}
+.icon-clock_24_filled:before {
+  content: '\ebcc';
+}
+.icon-clock_24_regular:before {
+  content: '\ebcd';
+}
+.icon-cloud_arrow_down_24_regular:before {
+  content: '\ebdb';
+}
+.icon-chevron_down_16_regular:before {
+  content: '\ebf5';
+}
+.icon-chat_16_filled:before {
+  content: '\ec06';
+}
+.icon-add_circle_16_regular:before {
+  content: '\ec09';
+}
+.icon-comment_24_filled:before {
+  content: '\ec0d';
+}
+.icon-comment_multiple_24_filled:before {
+  content: '\ec1f';
+}
+.icon-comment_multiple_24_regular:before {
+  content: '\ec20';
+}
+.icon-contact_card_24_regular:before {
+  content: '\ec38';
+}
+.icon-star_12_filled:before {
+  content: '\ec40';
+}
+.icon-copy_24_filled:before {
+  content: '\ec4b';
+}
+.icon-copy_24_regular:before {
+  content: '\ec4c';
+}
+.icon-star_12_regular:before {
+  content: '\ec59';
+}
+.icon-notepad_12_regular:before {
+  content: '\ec5b';
+}
+.icon-comment_12_filled:before {
+  content: '\ec5c';
+}
+.icon-chevron_up_12_regular:before {
+  content: '\ec61';
+}
+.icon-chevron_right_12_filled:before {
+  content: '\ec62';
+}
+.icon-chevron_left_12_filled:before {
+  content: '\ec64';
+}
+.icon-data_bar_vertical_24_regular:before {
+  content: '\ec76';
+}
+.icon-dismiss_24_filled:before {
+  content: '\ecc1';
+}
+.icon-dismiss_24_regular:before {
+  content: '\ecc2';
+}
+.icon-dismiss_circle_24_filled:before {
+  content: '\ecc3';
+}
+.icon-dismiss_circle_24_regular:before {
+  content: '\ecc4';
+}
+.icon-divider_short_24_filled:before {
+  content: '\ecc9';
+}
+.icon-divider_short_24_regular:before {
+  content: '\ecca';
+}
+.icon-document_24_filled:before {
+  content: '\ecd7';
+}
+.icon-document_24_regular:before {
+  content: '\ecd8';
+}
+.icon-document_arrow_left_24_regular:before {
+  content: '\ecdc';
+}
+.icon-document_bullet_list_24_regular:before {
+  content: '\ece2';
+}
+.icon-document_catch_up_24_regular:before {
+  content: '\ece8';
+}
+.icon-document_checkmark_24_regular:before {
+  content: '\ecea';
+}
+.icon-document_copy_24_regular:before {
+  content: '\ecee';
+}
+.icon-document_edit_24_filled:before {
+  content: '\ecf3';
+}
+.icon-document_edit_24_regular:before {
+  content: '\ecf4';
+}
+.icon-document_edit_24_regular1:before {
+  content: '\ecf5';
+}
+.icon-chevron_left_12_regular:before {
+  content: '\ed23';
+}
+.icon-document_pdf_24_filled:before {
+  content: '\ed2d';
+}
+.icon-document_pdf_24_regular:before {
+  content: '\ed2e';
+}
+.icon-document_text_24_filled:before {
+  content: '\ed45';
+}
+.icon-chevron_down_12_regular:before {
+  content: '\ed4f';
+}
+.icon-call_12_regular:before {
+  content: '\ed65';
+}
+.icon-video_12_regular:before {
+  content: '\ed67';
+}
+.icon-video_12_regular1:before {
+  content: '\ed68';
+}
+.icon-chat_12_regular:before {
+  content: '\ed6d';
+}
+.icon-add_12_filled:before {
+  content: '\ed6e';
+}
+.icon-add_12_regular:before {
+  content: '\ed6f';
+}
+.icon-lab_progress_icon_results_24_regular:before {
+  content: '\ed83';
+}
+.icon-lab_progress_icon_analysis_16_regular:before {
+  content: '\ed8e';
+}
+.icon-lab_progress_icon_first_visit_16_regular:before {
+  content: '\ed93';
+}
+.icon-lab_progress_icon_results_16_regular:before {
+  content: '\ed94';
+}
+.icon-edit_24_filled:before {
+  content: '\ed99';
+}
+.icon-edit_24_regular:before {
+  content: '\ed9a';
+}
+.icon-lab_progress_icon_sampling_16_regular:before {
+  content: '\ed9b';
+}
+.icon-error_circle_24_filled:before {
+  content: '\edbf';
+}
+.icon-lab_progress_icon_test_spec_16_regular:before {
+  content: '\edc7';
+}
+.icon-eye_hide_24_regular:before {
+  content: '\edca';
+}
+.icon-eye_show_24_regular:before {
+  content: '\edcc';
+}
+.icon-Discount_24_filled:before {
+  content: '\edd2';
+}
+.icon-failed_submission_48_filled:before {
+  content: '\edec';
+}
+.icon-flash_on_24_filled:before {
+  content: '\edf5';
+}
+.icon-flash_on_24_regular:before {
+  content: '\edf6';
+}
+.icon-success_submission_48_filled:before {
+  content: '\ee02';
+}
+.icon-comment_edit_24_regular:before {
+  content: '\ee17';
+}
+.icon-drafts_24_filled:before {
+  content: '\ee19';
+}
+.icon-comment_edit_24_filled:before {
+  content: '\ee1a';
+}
+.icon-gift_24_regular:before {
+  content: '\ee4a';
+}
+.icon-guest_24_regular:before {
+  content: '\ee76';
+}
+.icon-hat_graduation_24_filled:before {
+  content: '\ee83';
+}
+.icon-headset_24_regular:before {
+  content: '\ee8e';
+}
+.icon-heart_24_regular:before {
+  content: '\ee94';
+}
+.icon-home_24_filled:before {
+  content: '\ee9c';
+}
+.icon-home_24_regular:before {
+  content: '\ee9d';
+}
+.icon-image_24_filled:before {
+  content: '\eea6';
+}
+.icon-image_24_regular:before {
+  content: '\eea7';
+}
+.icon-info_24_filled:before {
+  content: '\eeca';
+}
+.icon-info_24_regular:before {
+  content: '\eecb';
+}
+.icon-library_24_filled:before {
+  content: '\ef05';
+}
+.icon-lightbulb_filament_24_regular:before {
+  content: '\ef0c';
+}
+.icon-list_24_regular:before {
+  content: '\ef1a';
+}
+.icon-location_24_filled:before {
+  content: '\ef23';
+}
+.icon-location_24_regular:before {
+  content: '\ef24';
+}
+.icon-lock_closed_24_regular:before {
+  content: '\ef2c';
+}
+.icon-mail_error_24_filled:before {
+  content: '\ef47';
+}
+.icon-map_24_filled:before {
+  content: '\ef65';
+}
+.icon-map_24_regular:before {
+  content: '\ef66';
+}
+.icon-megaphone_24_regular:before {
+  content: '\ef76';
+}
+.icon-navigation_24_regular:before {
+  content: '\efae';
+}
+.icon-notepad_24_filled:before {
+  content: '\efd1';
+}
+.icon-notepad_24_regular:before {
+  content: '\efd2';
+}
+.icon-options_24_filled:before {
+  content: '\efe5';
+}
+.icon-payment_24_regular:before {
+  content: '\f016';
+}
+.icon-people_team_toolbox_24_filled:before {
+  content: '\f033';
+}
+.icon-person_24_filled:before {
+  content: '\f035';
+}
+.icon-person_24_regular:before {
+  content: '\f036';
+}
+.icon-person_feedback_24_filled:before {
+  content: '\f04b';
+}
+.icon-person_feedback_24_regular:before {
+  content: '\f04c';
+}
+.icon-person_note_24_filled:before {
+  content: '\f053';
+}
+.icon-person_note_24_regular:before {
+  content: '\f054';
+}
+.icon-phone_24_regular:before {
+  content: '\f063';
+}
+.icon-premium_24_regular:before {
+  content: '\f0b7';
+}
+.icon-question_24_filled:before {
+  content: '\f0de';
+}
+.icon-question_24_regular:before {
+  content: '\f0df';
+}
+.icon-question_circle_24_filled:before {
+  content: '\f0e0';
+}
+.icon-question_circle_24_regular:before {
+  content: '\f0e1';
+}
+.icon-reading_mode_mobile_24_regular:before {
+  content: '\f0f7';
+}
+.icon-reward_24_filled:before {
+  content: '\f118';
+}
+.icon-ribbon_star_24_filled:before {
+  content: '\f120';
+}
+.icon-scan_thumb_up_24_regular:before {
+  content: '\f14d';
+}
+.icon-search_24_filled:before {
+  content: '\f156';
+}
+.icon-search_24_regular:before {
+  content: '\f157';
+}
+.icon-send_24_filled:before {
+  content: '\f164';
+}
+.icon-shield_task_24_regular:before {
+  content: '\f19f';
+}
+.icon-shifts_24_filled:before {
+  content: '\f1a2';
+}
+.icon-sign_out_24_regular:before {
+  content: '\f1bd';
+}
+.icon-star_24_filled:before {
+  content: '\f222';
+}
+.icon-star_emphasis_24_filled:before {
+  content: '\f22c';
+}
+.icon-stethoscope_24_filled:before {
+  content: '\f23d';
+}
+.icon-stethoscope_24_regular:before {
+  content: '\f23e';
+}
+.icon-subtract_24_regular:before {
+  content: '\f252';
+}
+.icon-subtract_circle_24_filled:before {
+  content: '\f253';
+}
+.icon-target_24_regular:before {
+  content: '\f2c7';
+}
+.icon-task_list_ltr_24_filled:before {
+  content: '\f2ce';
+}
+.icon-task_list_rtl_24_filled:before {
+  content: '\f2d0';
+}
+.icon-text_bullet_list_square_24_regular:before {
+  content: '\f30f';
+}
+.icon-text_bullet_list_square_edit_24_filled:before {
+  content: '\f310';
+}
+.icon-text_bullet_list_square_warning_24_filled:before {
+  content: '\f312';
+}
+.icon-text_quote_24_filled:before {
+  content: '\f3ae';
+}
+.icon-thumb_dislike_24_regular:before {
+  content: '\f3db';
+}
+.icon-thumb_like_24_regular:before {
+  content: '\f3dd';
+}
+.icon-timer_10_24_regular:before {
+  content: '\f3ed';
+}
+.icon-timer_24_filled:before {
+  content: '\f3ee';
+}
+.icon-timer_24_regular:before {
+  content: '\f3ef';
+}
+.icon-umbrella_24_filled:before {
+  content: '\f406';
+}
+.icon-umbrella_24_regular:before {
+  content: '\f407';
+}
+.icon-video_24_filled:before {
+  content: '\f424';
+}
+.icon-video_24_regular:before {
+  content: '\f425';
+}
+.icon-video_clip_24_filled:before {
+  content: '\f42c';
+}
+.icon-wallet_24_regular:before {
+  content: '\f44f';
+}
+.icon-wand_24_filled:before {
+  content: '\f452';
+}
+.icon-warning_24_filled:before {
+  content: '\f454';
+}
+.icon-warning_24_regular:before {
+  content: '\f455';
+}
+.icon-weather_moon_24_filled:before {
+  content: '\f466';
+}
+.icon-whiteboard_24_regular:before {
+  content: '\f48b';
+}
+.icon-apps_list_24_filled:before {
+  content: '\e995';
+}
+.icon-slide_grid_24_filled:before {
+  content: '\f1d4';
+}
+.icon-slide_grid_24_regular:before {
+  content: '\f1d5';
+}
+.icon-trophy_24_filled:before {
+  content: '\f400';
+}
+.icon-trophy_24_regular:before {
+  content: '\f401';
+}

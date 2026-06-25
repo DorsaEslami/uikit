@@ -1,0 +1,36 @@
+
+workflow:
+  rules:
+    - if: $CI_COMMIT_MESSAGE =~ /.* \#wip.*/
+      when: never
+    - if: $CI_COMMIT_BRANCH == "main" || ($CI_COMMIT_BRANCH =~ /^feature.*/) || ($CI_COMMIT_BRANCH =~ /^epic.*/) || $CI_PIPELINE_SOURCE == 'merge_request_event'
+
+variables:
+
+stages:
+  - build
+
+build-package:
+  stage: build
+  variables:
+    VERSION: '0.1.${CI_PIPELINE_ID}-${CI_COMMIT_REF_SLUG}-${CI_COMMIT_SHORT_SHA}'
+    STABLE_VERSION: '0.1.${CI_PIPELINE_ID}-${CI_COMMIT_SHORT_SHA}'
+  script:
+    - if [ "${CI_COMMIT_BRANCH}" = 'main' ]; then VERSION="${STABLE_VERSION}"; fi
+    - echo ${VERSION}
+    - mv .npmrc .npmrc.backup
+    - pnpm install --registry https://registry.npmjs.org
+    - mv .npmrc.backup .npmrc
+    - pnpm run build
+    - pnpm version ${VERSION} --no-git-tag-version
+    - pnpm publish --no-git-checks --tag ${CI_COMMIT_REF_SLUG}
+  cache:
+    key: node-modules
+    paths:
+      - node_modules
+  interruptible: true
+  rules:
+    - if: $CI_PIPELINE_SOURCE != 'merge_request_event'
+  tags:
+    - docker
+    - builder

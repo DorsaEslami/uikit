@@ -1,0 +1,145 @@
+{/* Introduction.mdx */}
+import { Meta } from "@storybook/blocks";
+
+<Meta title="Introduction" />
+
+# HoldCo UI Kit
+
+Welcome to the HoldCo UI Kit documentation. This is a production-grade, token-driven React component library built with:
+
+- **React 19** - Latest React features
+- **TypeScript** - Full type safety
+- **Tailwind CSS v4** - Utility-first styling
+- **Radix UI** - Accessible primitives
+- **shadcn/ui patterns** - Modern component architecture
+
+## Design Principles
+
+### Token-Driven Design
+
+All design values come from a centralized token system:
+
+```css
+/* GOOD - Token-based styling */
+className="bg-[var(--color-primary)] rounded-[var(--radius-md)]"
+
+/* BAD - Hardcoded values */
+className="bg-blue-500 rounded-lg"
+```
+
+### Theme System
+
+The theming system uses CSS variables for runtime theme switching:
+
+```tsx
+// Switch themes by changing data-theme attribute
+document.documentElement.dataset.theme = 'dark'
+```
+
+No component contains conditional theme logic. All theme-aware styling is handled through CSS variables.
+
+### Available Themes
+
+- **Light** - Default light theme
+- **Dark** - Dark mode variant
+
+## Getting Started
+
+### Installation
+
+```bash
+pnpm add @holdco/ui-kit
+```
+
+### Setup
+
+1. Import the styles in your app entry point:
+
+```tsx
+import '@holdco/ui-kit/styles.css'
+```
+
+2. Wrap your app with the ThemeProvider:
+
+```tsx
+import { ThemeProvider } from '@holdco/ui-kit'
+import type { ThemeConfig } from '@holdco/ui-kit'
+
+// Define your custom themes
+const lightTheme: ThemeConfig = {
+  name: 'light',
+  tokens: {
+    colors: {
+      background: '0 0% 100%',
+      foreground: '240 10% 3.9%',
+      primary: '240 5.9% 10%',
+      primaryForeground: '0 0% 98%',
+      // ... other color tokens
+    },
+    // ... other token categories
+  },
+}
+
+const darkTheme: ThemeConfig = {
+  name: 'dark',
+  tokens: {
+    colors: {
+      background: '240 10% 3.9%',
+      foreground: '0 0% 98%',
+      primary: '0 0% 98%',
+      primaryForeground: '240 5.9% 10%',
+      // ... other color tokens
+    },
+    // ... other token categories
+  },
+}
+
+const App = () => (
+  <ThemeProvider themes={[lightTheme, darkTheme]} defaultTheme="light">
+    {/* Your app */}
+  </ThemeProvider>
+)
+```
+
+### Using the Theme
+
+```tsx
+import { useTheme } from '@holdco/ui-kit'
+
+const ThemeToggle = () => {
+  const { theme, setTheme } = useTheme()
+
+  return (
+    <button onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>Toggle Theme</button>
+  )
+}
+```
+
+## Token Categories
+
+The token system includes:
+
+- **Colors** - Semantic color tokens (primary, secondary, muted, etc.)
+- **Spacing** - Consistent spacing scale
+- **Radius** - Border radius values
+- **Shadows** - Box shadow definitions
+- **Typography** - Font families, sizes, weights
+- **Transitions** - Animation timing
+- **Z-Index** - Layering system
+- **Focus** - Focus ring styles
+- **Elevation** - Shadow-based depth system
+
+## Architecture
+
+```
+src/
+  components/        # Future UI components
+  theme/
+    provider.tsx     # ThemeProvider component
+    tokens.ts        # Token type definitions
+    generate-css-vars.ts  # CSS variable generation
+  styles/
+    globals.css      # Global styles and CSS variables
+  utils/             # Utility functions
+  stories/           # Storybook stories and examples
+```

@@ -1,0 +1,6 @@
+# Ignore common build and output directories
+node_modules
+dist
+
+# Lockfile
+pnpm-lock.yaml
